@@ -1,0 +1,1 @@
+Upload to GitHub and deploy on Render. Set MONGO_URI.
